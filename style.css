@@ -1,0 +1,22 @@
+
+body {
+    display: grid;
+    grid-template-rows: auto 1fr auto; 
+}
+
+.page-header{
+    background-color: aqua;
+}
+.main-article{
+    background-color: rgb(94, 255, 0);
+    padding: 10px;
+}
+.page-footer{
+    background-color: rgb(80, 75, 75); 
+}
+
+#gambarartikel{
+    float: left;
+    width: 50px;
+}
+
